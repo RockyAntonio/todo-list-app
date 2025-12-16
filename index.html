@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>To-Do List App</h1>
+
+<section>
+    <h2>Agregar tarea</h2>
+    <input type="text" id="title" placeholder="Título">
+    <textarea id="description" placeholder="Descripción"></textarea>
+    <select id="type">
+        <option value="Trabajo">Trabajo</option>
+        <option value="Casa">Casa</option>
+        <option value="Negocios">Negocios</option>
+    </select>
+    <button onclick="addTask()">Agregar</button>
+</section>
+
+<section>
+    <h2>Lista de tareas</h2>
+    <ul id="taskList"></ul>
+</section>
+
+<section>
+    <h2>Detalle de tarea</h2>
+    <div id="taskDetail">Seleccione una tarea</div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
